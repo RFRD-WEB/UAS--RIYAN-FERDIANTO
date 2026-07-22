@@ -248,6 +248,10 @@ grid-template-columns:1fr;
 <a href="dashboard.php"><i class="fa-solid fa-house"></i> Dashboard</a>
 <a href="profil.php"><i class="fa-solid fa-user"></i> Profil</a>
 <a href="skill.php"><i class="fa-solid fa-code"></i> Skill</a>
+<a href="pendidikan.php" class="btn btn-primary">
+    <i class="fa-solid fa-graduation-cap me-2"></i>
+    Pendidikan
+</a>
 <a href="pendidikan.php"><i class="fa-solid fa-graduation-cap"></i> Pendidikan</a>
 <a href="pengalaman.php"><i class="fa-solid fa-briefcase"></i> Pengalaman</a>
 <a href="portfolio.php"><i class="fa-solid fa-image"></i> Portfolio</a>

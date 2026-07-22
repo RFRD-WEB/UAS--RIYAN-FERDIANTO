@@ -106,11 +106,18 @@ $data = mysqli_query($conn, "SELECT * FROM pengalaman ORDER BY id DESC");
                         </h5>
                         <p class="m-0 text-secondary" style="line-height: 1.6; max-width: 850px;"><?php echo nl2br($d['deskripsi']); ?></p>
                     </div>
-                    <div>
-                        <a href="hapus_pengalaman.php?id=<?php echo $d['id']; ?>" class="btn btn-danger btn-sm" onclick="return confirm('Apakah kamu yakin ingin menghapus pengalaman ini?')">
-                            <i class="fa fa-trash px-1"></i>
-                        </a>
-                    </div>
+                   <div class="d-flex gap-2">
+
+    <a href="edit_pengalaman.php?id=<?php echo $d['id']; ?>" class="btn btn-warning btn-sm">
+        <i class="fa fa-pen"></i>
+    </a>
+
+    <a href="hapus_pengalaman.php?id=<?php echo $d['id']; ?>" class="btn btn-danger btn-sm"
+       onclick="return confirm('Apakah kamu yakin ingin menghapus pengalaman ini?')">
+        <i class="fa fa-trash"></i>
+    </a>
+
+</div>
                 </div>
             </div>
         <?php 

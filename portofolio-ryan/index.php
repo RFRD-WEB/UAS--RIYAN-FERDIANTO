@@ -292,6 +292,20 @@ display:none;
 
 }
 
+.contact-card{
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.contact-card:hover{
+    transform: translateY(-5px);
+}
+
 </style>
 </head>
 <body>
@@ -504,34 +518,40 @@ Portfolio Design
 <div class="container">
 
 <h2 class="title">
-Kontak
-</h2>
+<h2>Kontak</h2>
 
 <div class="contact-grid">
 
-<div class="glass contact-card">
-<i class="fa-solid fa-envelope"></i>
-<p><?= $kontak['email']; ?></p>
-</div>
+    <!-- Email -->
+    <a href="mailto:ferdyr597@gmail.com" class="glass contact-card">
+        <i class="fa-solid fa-envelope"></i>
+        <p>ferdyr597@gmail.com</p>
+    </a>
 
-<div class="glass contact-card">
-<i class="fa-brands fa-whatsapp"></i>
-<p><?= $kontak['whatsapp']; ?></p>
-</div>
+    <!-- WhatsApp -->
+    <a href="https://wa.me/62859175393457" target="_blank" class="glass contact-card">
+        <i class="fa-brands fa-whatsapp"></i>
+        <p>0859175393457</p>
+    </a>
 
-<div class="glass contact-card">
-<i class="fa-brands fa-instagram"></i>
-<p><?= $kontak['instagram']; ?></p>
-</div>
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/ryanfrdyyy?igsh=MTEwdmsxdG9ucGp5Ng==" target="_blank" class="glass contact-card">
+        <i class="fa-brands fa-instagram"></i>
+        <p>@ryanfrdyyy</p>
+    </a>
 
-<div class="glass contact-card">
-<i class="fa-brands fa-linkedin"></i>
-<p><?= $kontak['linkedin']; ?></p>
-</div>
+    <!-- LinkedIn -->
+    <a href="#" class="glass contact-card">
+        <i class="fa-brands fa-linkedin"></i>
+        <p>LinkedIn</p>
+    </a>
 
-<div class="glass contact-card">
-<i class="fa-brands fa-github"></i>
-<p><?= $kontak['github']; ?></p>
+    <!-- GitHub -->
+    <a href="#" class="glass contact-card">
+        <i class="fa-brands fa-github"></i>
+        <p>GitHub</p>
+    </a>
+
 </div>
 
 </div>
